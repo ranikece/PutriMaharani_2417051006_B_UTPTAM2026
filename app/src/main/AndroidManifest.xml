@@ -12,6 +12,9 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.PutriMaharani_2417051006_B_UTPTAM2026">
         <activity
+            android:name=".SplashScreenActivity"
+            android:exported="false" />
+        <activity
             android:name=".MainActivity"
             android:exported="true"
             android:label="@string/app_name"
